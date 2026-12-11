@@ -2,7 +2,7 @@ NAME = push_swap
 FLAGS = -Wall -Wextra -Werror
 CC = cc
 
-SRC = addback_node.c disorder.c free.c ft_atoi.c has_duplicate.c is_valid_number.c lstlast.c main.c new_node.c str_to_int.c
+SRC = 
 
 OBJ = $(SRC:.c=.o)
 
