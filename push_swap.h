@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:30 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/11 16:11:16 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/11 16:59:01 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,9 +21,11 @@ typedef struct s_node
 
 # define INT_MAX 2147483647
 # define INT_MIN -2147483648
-# include <stdio.h>//! remove this before pushing
+# include <stdio.h> //! remove this before pushing
 # include <stdlib.h>
 # include <unistd.h>
-
+int ft_atoi(char *str);
+int	valid_number(int ac, char **av);
+int duplicate(int ac, char **av);
 
 #endif
