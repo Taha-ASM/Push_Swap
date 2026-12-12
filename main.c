@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/12 18:23:02 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/12 20:15:07 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,3 +25,8 @@ int	main(int ac, char **av)
 		printf("valid\n");
 	return (0);
 }
+
+
+//todo: handle spaces
+//todo: "1 2 3    --simple    9" 5 35 2 handl this case
+//todo: --simple 5 6 2 0 hanle this case
