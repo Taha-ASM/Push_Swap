@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:30 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/11 16:59:01 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/12 18:58:24 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,11 @@ typedef struct s_node
 	int				value;
 	struct s_node	*link;
 }					t_node;
+
+typedef struct s_stack
+{
+	t_node top;
+}	t_stack;
 
 # define INT_MAX 2147483647
 # define INT_MIN -2147483648
