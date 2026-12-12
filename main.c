@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/11 17:04:54 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/12 18:19:43 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,10 +14,15 @@
 
 int	main(int ac, char **av)
 {
-	if(duplicate(ac, av) && valid_number(ac, av))
-		printf("valid\n");
+	if(ac < 2)
+		return 0;
+	if(!valid_number(ac, av) || !duplicate(ac, av))
+	{
+		write(2, "Error\n", 6);
+		return 1;
+	}
 	else
-		printf("Error again\n");
+		printf("valid\n");
 	return (0);
 }
 
