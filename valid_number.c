@@ -6,11 +6,41 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:19 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/12 18:19:16 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/12 18:35:13 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+
+static int	ft_strcmp(char *s1, char *s2)
+{
+	int	i;
+
+	i = 0;
+	while (s1[i] || s2[i])
+	{
+		if (s1[i] == s2[i])
+			i++;
+		else
+			return (s1[i] - s2[i]);
+	}
+	return (0);
+}
+
+static int	flags(char *str)
+{
+	if (!ft_strcmp(str, "--simple"))
+		return (1);
+	if (!ft_strcmp(str, "--medium"))
+		return (1);
+	if (!ft_strcmp(str, "--complex"))
+		return (1);
+	if (!ft_strcmp(str, "--adaptive"))
+		return (1);
+	if (!ft_strcmp(str, "--bench"))
+		return (1);
+	return (0);
+}
 
 static int	convert(char *str)
 {
@@ -49,7 +79,10 @@ int	valid_number(int ac, char **av)
 	while (i < ac)
 	{
 		if (!convert(av[i]))
-			return (0);
+		{
+			if (!flags(av[i]))
+				return (0);
+		}
 		i++;
 	}
 	return (1);

@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/12 18:19:43 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/12 18:23:02 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,7 +25,3 @@ int	main(int ac, char **av)
 		printf("valid\n");
 	return (0);
 }
-
-
-//todo: handle empty string Error
-//todo: empty input means valid input print nothing
