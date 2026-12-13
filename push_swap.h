@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:30 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/12 18:58:24 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/13 10:18:16 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,5 +32,7 @@ typedef struct s_stack
 int ft_atoi(char *str);
 int	valid_number(int ac, char **av);
 int duplicate(int ac, char **av);
+int	ft_strcmp(char *s1, char *s2);
+int	flags(char *str);
 
 #endif
