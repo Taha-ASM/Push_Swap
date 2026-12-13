@@ -19,20 +19,23 @@ typedef struct s_node
 	struct s_node	*link;
 }					t_node;
 
-typedef struct s_stack
+typedef struct s_arg
 {
-	t_node top;
-}	t_stack;
+    char            *value;
+    struct s_arg    *next;
+}   t_arg;
 
 # define INT_MAX 2147483647
 # define INT_MIN -2147483648
-# include <stdio.h> //! remove this before pushing
 # include <stdlib.h>
 # include <unistd.h>
 int ft_atoi(char *str);
-int	valid_number(int ac, char **av);
-int duplicate(int ac, char **av);
+int	valid_number(t_arg *argv);
+int duplicate(t_arg *argv);
 int	ft_strcmp(char *s1, char *s2);
 int	flags(char *str);
+char	**ft_split(char *str, char c);
+void arg_add_back(t_arg **head, t_arg *new);
+t_arg *new_arg(char *value);
 
 #endif

@@ -12,28 +12,27 @@
 
 #include "push_swap.h"
 
-int	duplicate(int ac, char **av)
+int	duplicate(t_arg *argv)
 {
-	int	i;
-	int	j;
+	t_arg *curr;
+	t_arg *next;
 
-	i = 1;
-	j = 0;
-	while (i < ac)
+	curr = argv;
+	while (curr)
 	{
-		j = i + 1;
-		while (j < ac)
+		next = curr->next;
+		while (next)
 		{
-			if(!flags(av[i]))
+			if(!flags(curr->value))
 			{
-				if (ft_atoi(av[i]) == ft_atoi(av[j]))
+				if (ft_atoi(curr->value) == ft_atoi(next->value))
 					return (0);
 			}
 			else
 				break;
-			j++;
+			next = next->next;
 		}
-		i++;
+		curr = curr->next;
 	}
 	return (1);
 }

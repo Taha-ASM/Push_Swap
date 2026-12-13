@@ -105,23 +105,3 @@ char	**ft_split(char *str, char c)
 		return (NULL);
 	return (res);
 }
-
-int	main(void)
-{
-	char	*str = "taha ait si mhand";
-	char	**res;
-	int		i;
-
-	res = ft_split(str, ' ');
-	if (!res)
-		return (1);
-	i = 0;
-	while (res[i])
-	{
-		printf("%s\n", res[i]);
-		free(res[i]);
-		i++;
-	}
-	free(res);
-	return (0);
-}

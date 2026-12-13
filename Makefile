@@ -2,7 +2,8 @@ NAME = push_swap
 FLAGS = -Wall -Wextra -Werror
 CC = cc
 
-SRC = duplicate.c valid_number.c ft_atoi.c flag.c
+SRC = duplicate.c valid_number.c ft_atoi.c flag.c ft_split.c \
+	  node_arg.c arg_add_back.c
 
 OBJ = $(SRC:.c=.o)
 

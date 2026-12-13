@@ -15,7 +15,7 @@
 static int	convert(char *str)
 {
 	int	i;
-	int	res;
+	long	res;
 	int	sign;
 
 	i = 0;
@@ -35,25 +35,25 @@ static int	convert(char *str)
 			return (0);
 		res = res * 10 + (str[i] - '0');
 		if (res * sign > INT_MAX || res * sign < INT_MIN)
-			return (0);
+			return (0); //todo: rememver to back for this for edge case about overflow
 		i++;
 	}
 	return (1);
 }
 
-int	valid_number(int ac, char **av)
+int	valid_number(t_arg *argv)
 {
-	int	i;
+	t_arg *curr;
 
-	i = 1;
-	while (i < ac)
+	curr = argv;
+	while (curr)
 	{
-		if (!convert(av[i]))
+		if (!convert(curr->value))
 		{
-			if (!flags(av[i]))
+			if (!flags(curr->value))
 				return (0);
 		}
-		i++;
+    	curr = curr->next;
 	}
 	return (1);
 }
