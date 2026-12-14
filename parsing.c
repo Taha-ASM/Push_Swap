@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 08:40:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/14 10:19:05 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/14 10:59:35 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,7 +58,7 @@ static int	add_split(char *str, t_arg **head)
 	return (1);
 }
 
-static void	free_args(t_arg *head)
+void	free_args(t_arg *head)
 {
 	t_arg	*tmp;
 

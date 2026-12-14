@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:30 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/14 10:02:30 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/14 10:59:39 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,5 +44,6 @@ void				arg_add_back(t_arg **head, t_arg *new);
 t_arg				*new_arg(char *value);
 t_arg				*parsing(int ac, char **av);
 int					space(char *str);
+void	free_args(t_arg *head);
 
 #endif
