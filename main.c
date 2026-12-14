@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/14 08:48:01 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/14 09:03:08 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,10 +28,10 @@ int	main(int ac, char **av)
 	}
 	else
 	{
-		while(i < ac)
+		while(argv)
 		{
-			printf("%s\n", av[i]);
-			i++;
+			printf("%s\n", argv->value);
+			argv = argv->next;
 		}
 	}
 	return (0);

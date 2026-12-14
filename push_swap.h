@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:30 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/14 08:46:49 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/14 09:04:06 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,9 +22,9 @@ typedef struct s_node
 
 typedef struct s_arg
 {
-    char            *value;
-    struct s_arg    *next;
-}   t_arg;
+	char			*value;
+	struct s_arg	*next;
+}					t_arg;
 
 //* for macros Value
 # define INT_MAX 2147483647
@@ -35,14 +35,14 @@ typedef struct s_arg
 # include <unistd.h>
 
 //* functions used
-int ft_atoi(char *str);
-int	valid_number(t_arg *argv);
-int duplicate(t_arg *argv);
-int	flags(char *str);
-char	**ft_split(char *str, char c);
-void arg_add_back(t_arg **head, t_arg *new);
-t_arg *new_arg(char *value);
-t_arg	*parsing(int ac, char **av);
-int space(char *str);
+int					ft_atoi(char *str);
+int					valid_number(t_arg *argv);
+int					duplicate(t_arg *argv);
+int					flags(char *str);
+char				**ft_split(char *str, char c);
+void				arg_add_back(t_arg **head, t_arg *new);
+t_arg				*new_arg(char *value);
+t_arg				*parsing(int ac, char **av);
+int					space(char *str);
 
 #endif
