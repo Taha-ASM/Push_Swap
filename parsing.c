@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 08:40:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/14 09:41:54 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/14 10:01:40 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,12 +23,15 @@ static int	add_one(char *str, t_arg **argv)
 	return (1);
 }
 
-static void	free_split(char **str, int i)
+static void	free_split(char **str)
 {
-	while (i > 0)
+	int	i;
+
+	i = 0;
+	while (str[i])
 	{
-		i--;
 		free(str[i]);
+		i++;
 	}
 	free(str);
 }
@@ -46,14 +49,15 @@ static int	add_split(char *str, t_arg **argv)
 	{
 		if (!add_one(res[i], argv))
 		{
-			free_split(res, i);
+			free_split(res);
 			return (0);
 		}
 		i++;
 	}
-	free_split(res, i);
+	free_split(res);
 	return (1);
 }
+
 static void	free_args(t_arg *argv)
 {
 	t_arg	*tmp;

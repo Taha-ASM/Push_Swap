@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:19 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/13 10:17:57 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/14 10:03:19 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 static int	convert(char *str)
 {
-	int	i;
+	int		i;
 	long	res;
-	int	sign;
+	int		sign;
 
 	i = 0;
 	res = 0;
@@ -35,7 +35,7 @@ static int	convert(char *str)
 			return (0);
 		res = res * 10 + (str[i] - '0');
 		if (res * sign > INT_MAX || res * sign < INT_MIN)
-			return (0); //todo: rememver to back for this for edge case about overflow
+			return (0);
 		i++;
 	}
 	return (1);
@@ -43,7 +43,7 @@ static int	convert(char *str)
 
 int	valid_number(t_arg *argv)
 {
-	t_arg *curr;
+	t_arg	*curr;
 
 	curr = argv;
 	while (curr)
@@ -53,7 +53,7 @@ int	valid_number(t_arg *argv)
 			if (!flags(curr->value))
 				return (0);
 		}
-    	curr = curr->next;
+		curr = curr->next;
 	}
 	return (1);
 }

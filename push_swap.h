@@ -6,12 +6,16 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:30 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/14 09:04:06 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/14 10:02:30 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
+
+//* librarys
+# include <stdlib.h>
+# include <unistd.h>
 
 //* linked list
 typedef struct s_node
@@ -29,10 +33,6 @@ typedef struct s_arg
 //* for macros Value
 # define INT_MAX 2147483647
 # define INT_MIN -2147483648
-
-//* librarys
-# include <stdlib.h>
-# include <unistd.h>
 
 //* functions used
 int					ft_atoi(char *str);

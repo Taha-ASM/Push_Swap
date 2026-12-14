@@ -6,27 +6,31 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:15 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/13 10:11:00 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/14 10:02:06 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int ft_atoi(char *str)
+int	ft_atoi(char *str)
 {
-	int i = 0;
-	int sign = 1;
-	long res = 0;
-	if(str[i] == '-' || str[i] == '+')
+	int		i;
+	int		sign;
+	long	res;
+
+	i = 0;
+	sign = 1;
+	res = 0;
+	if (str[i] == '-' || str[i] == '+')
 	{
-		if(str[i] == '-')
+		if (str[i] == '-')
 			sign = -1;
 		i++;
 	}
-	while('0' <= str[i] && str[i] <= '9')
+	while ('0' <= str[i] && str[i] <= '9')
 	{
 		res = res * 10 + (str[i] - '0');
 		i++;
 	}
-	return res * sign;
+	return (res * sign);
 }
