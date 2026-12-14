@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/13 10:33:40 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/13 10:57:35 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/14 08:25:14 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,7 +53,7 @@ static char	*get_word(char *str, char c)
 	return (arr);
 }
 
-void my_free(char **res, int i)
+static void my_free(char **res, int i)
 {
     while(i > 0)
     {

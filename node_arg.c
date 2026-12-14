@@ -1,13 +1,46 @@
 #include "push_swap.h"
 
-t_arg *new_arg(char *value)
+static size_t	ft_strlen(const char *str)
 {
-    t_arg *arg;
+	size_t	i;
 
-    arg = malloc(sizeof(t_arg));
-    if(!arg)
-        return NULL;
-    arg->value = value;
-    arg->next = NULL;
-    return arg;
+	i = 0;
+	while (str[i])
+		i++;
+	return (i);
+}
+
+static char	*ft_strdup(const char *s)
+{
+	char	*arr;
+	int		len;
+	size_t	i;
+
+	len = ft_strlen(s);
+	arr = malloc((len + 1) * 1);
+	i = 0;
+	while (s[i])
+	{
+		arr[i] = s[i];
+		i++;
+	}
+	arr[i] = '\0';
+	return (arr);
+}
+
+t_arg	*new_arg(char *value)
+{
+	t_arg	*arg;
+
+	arg = malloc(sizeof(t_arg));
+	if (!arg)
+		return (NULL);
+	arg->value = ft_strdup(value);
+	if (!arg->value)
+	{
+		free(arg);
+		return (NULL);
+	}
+	arg->next = NULL;
+	return (arg);
 }
