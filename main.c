@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/14 08:43:43 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/14 08:48:01 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,7 @@
 int	main(int ac, char **av)
 {
 	t_arg *argv;
+	int i = 1;
 
 	argv = parsing(ac, av);
 	if(!valid_number(argv) || !duplicate(argv))
@@ -26,9 +27,12 @@ int	main(int ac, char **av)
 		return 1;
 	}
 	else
-		printf("valid\n");
+	{
+		while(i < ac)
+		{
+			printf("%s\n", av[i]);
+			i++;
+		}
+	}
 	return (0);
 }
-
-
-//todo: "1 2 3    --simple    9" 5 35 2 handl this case
