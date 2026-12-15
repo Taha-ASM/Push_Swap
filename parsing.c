@@ -5,92 +5,34 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/14 08:40:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/14 10:59:35 by tait-si          ###   ########.fr       */
+/*   Created: 2026/12/15 14:45:19 by tait-si           #+#    #+#             */
+/*   Updated: 2026/12/15 14:54:26 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static int	add_one(char *str, t_arg **head)
+int linker(int ac, char **av, t_list **head, int i)
 {
-	t_arg	*new;
+    
+}
 
-	new = new_arg(str);
-	if (!new)
-		return (0);
-	arg_add_back(head, new);
+int	ft_check_duplicate(t_list *head)
+{
+	t_list	*curr;
+	t_list	*next;
+
+	curr = head;
+	while (curr)
+	{
+		next = curr->next;
+		while (next)
+		{
+			if (*(ssize_t *)curr->value == *(ssize_t *)next->value)
+				return (0);
+			next = next->next;
+		}
+		curr = curr->next;
+	}
 	return (1);
-}
-
-static void	free_split(char **str)
-{
-	int	i;
-
-	i = 0;
-	while (str[i])
-	{
-		free(str[i]);
-		i++;
-	}
-	free(str);
-}
-
-static int	add_split(char *str, t_arg **head)
-{
-	int		i;
-	char	**res;
-
-	i = 0;
-	res = ft_split(str, ' ');
-	if (!res)
-		return (0);
-	while (res[i])
-	{
-		if (!add_one(res[i], head))
-		{
-			free_split(res);
-			return (0);
-		}
-		i++;
-	}
-	free_split(res);
-	return (1);
-}
-
-void	free_args(t_arg *head)
-{
-	t_arg	*tmp;
-
-	while (head)
-	{
-		tmp = head;
-		head = head->next;
-		free(tmp->value);
-		free(tmp);
-	}
-}
-
-t_arg	*parsing(int ac, char **av)
-{
-	int		i;
-	t_arg	*head;
-
-	i = 1;
-	head = NULL;
-	while (i < ac)
-	{
-		if (space(av[i]))
-		{
-			if (!add_split(av[i], &head))
-				return (free_args(head), NULL);
-		}
-		else
-		{
-			if (!add_one(av[i], &head))
-				return (free_args(head), NULL);
-		}
-		i++;
-	}
-	return (head);
 }

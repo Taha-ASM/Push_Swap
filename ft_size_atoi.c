@@ -1,40 +1,36 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   arg_add_back.c                                     :+:      :+:    :+:   */
+/*   ft_size_atoi.c                                     :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/14 10:03:56 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/14 10:03:57 by tait-si          ###   ########.fr       */
+/*   Created: 2026/12/10 08:58:15 by tait-si           #+#    #+#             */
+/*   Updated: 2026/12/15 14:33:27 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static t_arg	*last_arg(t_arg **head)
+ssize_t	ft_atoi(char *str)
 {
-	t_arg	*curr;
+	ssize_t	i;
+	ssize_t	sign;
+	ssize_t	res;
 
-	curr = *head;
-	if (!curr)
-		return (NULL);
-	while (curr->next != NULL)
-		curr = curr->next;
-	return (curr);
-}
-
-void	arg_add_back(t_arg **head, t_arg *new)
-{
-	t_arg	*curr;
-
-	if (!head || !new)
-		return ;
-	if (!*head)
+	i = 0;
+	sign = 1;
+	res = 0;
+	if (str[i] == '-' || str[i] == '+')
 	{
-		*head = new;
-		return ;
+		if (str[i] == '-')
+			sign = -1;
+		i++;
 	}
-	curr = last_arg(head);
-	curr->next = new;
+	while ('0' <= str[i] && str[i] <= '9')
+	{
+		res = res * 10 + (str[i] - '0');
+		i++;
+	}
+	return (res * sign);
 }

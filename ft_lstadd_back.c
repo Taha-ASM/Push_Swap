@@ -1,36 +1,40 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_atoi.c                                          :+:      :+:    :+:   */
+/*   ft_lstadd_back.c                                   :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/10 08:58:15 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/14 10:02:06 by tait-si          ###   ########.fr       */
+/*   Created: 2026/12/14 10:03:56 by tait-si           #+#    #+#             */
+/*   Updated: 2026/12/15 14:38:26 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-int	ft_atoi(char *str)
+static t_list	*ft_lstlast(t_list **head)
 {
-	int		i;
-	int		sign;
-	long	res;
+	t_list	*curr;
 
-	i = 0;
-	sign = 1;
-	res = 0;
-	if (str[i] == '-' || str[i] == '+')
+	curr = *head;
+	if (!curr)
+		return (NULL);
+	while (curr->next != NULL)
+		curr = curr->next;
+	return (curr);
+}
+
+void	add_back(t_list **head, t_list *new)
+{
+	t_list	*curr;
+
+	if (!head || !new)
+		return ;
+	if (!*head)
 	{
-		if (str[i] == '-')
-			sign = -1;
-		i++;
+		*head = new;
+		return ;
 	}
-	while ('0' <= str[i] && str[i] <= '9')
-	{
-		res = res * 10 + (str[i] - '0');
-		i++;
-	}
-	return (res * sign);
+	curr = lstlast(head);
+	curr->next = new;
 }
