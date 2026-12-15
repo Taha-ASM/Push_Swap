@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:30 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/14 10:59:39 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/15 13:55:57 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,7 +37,8 @@ typedef struct s_arg
 //* functions used
 int					ft_atoi(char *str);
 int					valid_number(t_arg *argv);
-int					duplicate(t_arg *argv);
+int					duplicate_numbers(t_arg *argv);
+int					duplicate_flags(t_arg *argv);
 int					flags(char *str);
 char				**ft_split(char *str, char c);
 void				arg_add_back(t_arg **head, t_arg *new);
