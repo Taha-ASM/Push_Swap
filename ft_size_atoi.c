@@ -6,13 +6,13 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:15 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/15 14:33:27 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/16 11:16:14 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-ssize_t	ft_atoi(char *str)
+ssize_t	ft_size_atoi(char *str)
 {
 	ssize_t	i;
 	ssize_t	sign;

@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:30 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/15 14:44:30 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/16 11:18:25 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,10 +29,11 @@ typedef struct s_list
 # define INT_MIN -2147483648
 
 //* functions used
-int					ft_atoi(char *str);
+ssize_t				ft_size_atoi(char *str);
 void				ft_lstadd_back(t_list **head, t_list *new);
 t_list				*new_node(void *value);
-ssize_t				ft_atoi(char *str);
 void				ft_lstclear(t_list **head);
+int					ft_check_duplicate(t_list *head);
+int					linker(int ac, char **av, t_list **head, int i);
 
 #endif

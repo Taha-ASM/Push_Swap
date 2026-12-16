@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/14 10:03:56 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/15 14:38:26 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/16 11:20:44 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,7 @@ static t_list	*ft_lstlast(t_list **head)
 	return (curr);
 }
 
-void	add_back(t_list **head, t_list *new)
+void	ft_lstadd_back(t_list **head, t_list *new)
 {
 	t_list	*curr;
 
@@ -35,6 +35,6 @@ void	add_back(t_list **head, t_list *new)
 		*head = new;
 		return ;
 	}
-	curr = lstlast(head);
+	curr = ft_lstlast(head);
 	curr->next = new;
 }

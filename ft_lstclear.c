@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 14:41:49 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/15 14:43:22 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/16 11:20:54 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ void	ft_lstclear(t_list **head)
 	t_list	*tmp;
 
 	if (!head)
-		return (NULL);
+		return ;
 	curr = *head;
 	while (curr)
 	{

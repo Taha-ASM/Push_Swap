@@ -2,7 +2,7 @@ NAME = push_swap
 FLAGS = -Wall -Wextra -Werror
 CC = cc
 
-SRC = new_node.c add_back.c ft_size_atoi.c
+SRC = ft_lstadd_back.c ft_lstclear.c ft_size_atoi.c new_node.c parsing.c
 
 OBJ = $(SRC:.c=.o)
 
