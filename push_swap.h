@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:30 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/16 11:18:25 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/16 14:20:03 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,6 +34,8 @@ void				ft_lstadd_back(t_list **head, t_list *new);
 t_list				*new_node(void *value);
 void				ft_lstclear(t_list **head);
 int					ft_check_duplicate(t_list *head);
+int					is_valid_string(char *str);
 int					linker(int ac, char **av, t_list **head, int i);
+char				**ft_split(char const *s, char c);
 
 #endif
