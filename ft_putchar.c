@@ -6,11 +6,11 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/31 19:32:42 by tait-si           #+#    #+#             */
-/*   Updated: 2026/11/01 19:08:58 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/17 11:22:08 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_printf.h"
+#include "push_swap.h"
 
 int	ft_putchar(char c)
 {

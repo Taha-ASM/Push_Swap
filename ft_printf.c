@@ -6,13 +6,13 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/31 19:15:25 by tait-si           #+#    #+#             */
-/*   Updated: 2026/11/01 21:11:18 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/17 11:22:44 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_printf.h"
+#include "push_swap.h"
 
-int	is_equal(char c, va_list list)
+static int	is_equal(char c, va_list list)
 {
 	int	count;
 
@@ -22,15 +22,6 @@ int	is_equal(char c, va_list list)
 	else if (c == 's')
 		count += ft_putstr(va_arg(list, char *));
 	else if (c == 'p')
-		count += ft_puthex(va_arg(list, void *));
-	else if (c == 'd' || c == 'i')
-		count += ft_putnbr(va_arg(list, int));
-	else if (c == 'u')
-		count += ft_unsigned(va_arg(list, unsigned int));
-	else if (c == 'x' || c == 'X')
-		count += ft_hex(va_arg(list, unsigned int), c);
-	else if (c == '%')
-		count += write(1, "%", 1);
 	return (count);
 }
 
