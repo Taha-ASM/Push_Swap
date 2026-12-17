@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/15 14:45:19 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/16 15:01:37 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/17 11:24:24 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,7 +48,7 @@ int	linker(int ac, char **av, t_list **head, int i)
             if(!work(&j, &new, res[x]))
                 return 0;
 			ft_lstadd_back(head, new);
-			printf("%ld\n", *(ssize_t *)new->value);
+			printf("%ld\n", *(ssize_t *)new->value); //! remove this before pushing
 			free(res[x]);
 			x++;
 		}

@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:30 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/17 11:22:59 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/17 11:28:08 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,5 +41,6 @@ int					ft_printf(const char *format, ...);
 char				**ft_split(char const *s, char c);
 int					ft_putstr(char *s);
 int					ft_putchar(char c);
+int					ft_strcmp(char *s1, char *s2);
 
 #endif

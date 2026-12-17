@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/16 14:47:42 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/17 11:29:14 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,13 +20,13 @@ static int	flags(char **av)
 	c = 0;
 	if (av[1][0] == '-' && av[1][1] == '-' && av[1][2] != '\0')
 	{
-		if (av[1][2] == 's')
+		if (ft_strcmp(av[1]+2, "simple"))
 			c = 10;
-		if (av[1][2] == 'm')
+		if (ft_strcmp(av[1]+2, "medium"))
 			c = 20;
-		if (av[1][2] == 'c')
+		if (ft_strcmp(av[1]+2, "complex"))
 			c = 30;
-		if (av[1][2] == 'a')
+		if (ft_strcmp(av[1]+2, "adaptive"))
 			c = 40;
 	}
 	return (c);
@@ -94,6 +94,7 @@ int	main(int ac, char **av)
 		write(2, "Error\n", 6);
 		return (1);
 	}
+	printf("%d\n", c);
 	// decision(&a, &b, c);
 	ft_lstclear(&a);
 	return (0);

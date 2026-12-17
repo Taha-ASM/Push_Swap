@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/31 19:15:25 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/17 11:22:44 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/17 11:25:20 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,6 @@ static int	is_equal(char c, va_list list)
 		count += ft_putchar(va_arg(list, int));
 	else if (c == 's')
 		count += ft_putstr(va_arg(list, char *));
-	else if (c == 'p')
 	return (count);
 }
 
