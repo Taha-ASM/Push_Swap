@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/17 11:29:14 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/17 11:50:39 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -63,8 +63,8 @@ static int	check_valid_str(char **av)
 // static void    decision(t_list **a, t_list **b, int c)
 // {
 //     if (c == 10)
-//         lowd(a, b); //* lowe disorder
-//     if (c == 20)
+//         simple_algo(a, b); //* lowe disorder
+//     if (c == 20) 
 //         md(a, b); //* medium disorder
 //     if (c == 30)
 //         hd(a, b); //* hard disorder
@@ -94,7 +94,6 @@ int	main(int ac, char **av)
 		write(2, "Error\n", 6);
 		return (1);
 	}
-	printf("%d\n", c);
 	// decision(&a, &b, c);
 	ft_lstclear(&a);
 	return (0);
