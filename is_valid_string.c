@@ -28,5 +28,3 @@ int	is_valid_string(char *str)
 	}
 	return (has_space && has_digit);
 }
-
-// ./a.out 4 3 2 1 "9 -8 +7"
