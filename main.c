@@ -6,30 +6,30 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/18 16:48:05 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/18 16:54:09 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static int	which_flags(char **av)
-{
-	int	c;
+// static int	which_flags(char **av)
+// {
+// 	int	c;
 
-	c = 0;
-	if (av[1][0] == '-' && av[1][1] == '-' && av[1][2] != '\0')
-	{
-		if (ft_strcmp(av[1] + 2, "simple"))
-			c = 10;
-		if (ft_strcmp(av[1] + 2, "medium"))
-			c = 20;
-		if (ft_strcmp(av[1] + 2, "complex"))
-			c = 30;
-		if (ft_strcmp(av[1] + 2, "adaptive"))
-			c = 40;
-	}
-	return (c);
-}
+// 	c = 0;
+// 	if (av[1][0] == '-' && av[1][1] == '-' && av[1][2] != '\0')
+// 	{
+// 		if (ft_strcmp(av[1] + 2, "simple"))
+// 			c = 10;
+// 		if (ft_strcmp(av[1] + 2, "medium"))
+// 			c = 20;
+// 		if (ft_strcmp(av[1] + 2, "complex"))
+// 			c = 30;
+// 		if (ft_strcmp(av[1] + 2, "adaptive"))
+// 			c = 40;
+// 	}
+// 	return (c);
+// }
 
 // static void    decision(t_list **a, t_list **b, int c)
 // {
@@ -47,7 +47,7 @@ int	main(int ac, char **av)
 {
 	t_list *a = NULL;
 	t_list *b = NULL;
-	int c = which_flags(av);
+	// int c = which_flags(av); //todo: coming soon...
 	if (ac < 2)
 		return (0);
 	if (!check_valid_arg(ac, av))
@@ -65,3 +65,5 @@ int	main(int ac, char **av)
 	// ft_lstclear(&a);
 	return (0);
 }
+
+//todo: disorder function
