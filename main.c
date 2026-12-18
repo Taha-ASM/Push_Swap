@@ -6,65 +6,36 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/17 11:50:39 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/18 16:48:05 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-#include <stdio.h>
 
-static int	flags(char **av)
+static int	which_flags(char **av)
 {
 	int	c;
 
 	c = 0;
 	if (av[1][0] == '-' && av[1][1] == '-' && av[1][2] != '\0')
 	{
-		if (ft_strcmp(av[1]+2, "simple"))
+		if (ft_strcmp(av[1] + 2, "simple"))
 			c = 10;
-		if (ft_strcmp(av[1]+2, "medium"))
+		if (ft_strcmp(av[1] + 2, "medium"))
 			c = 20;
-		if (ft_strcmp(av[1]+2, "complex"))
+		if (ft_strcmp(av[1] + 2, "complex"))
 			c = 30;
-		if (ft_strcmp(av[1]+2, "adaptive"))
+		if (ft_strcmp(av[1] + 2, "adaptive"))
 			c = 40;
 	}
 	return (c);
-}
-
-static int	check_valid_str(char **av)
-{
-	int	j;
-	int	i;
-
-	i = 1;
-	if (av[1][0] == '-' && av[1][1] == '-' && av[1][2] != '\0')
-		i = 2;
-	while (av[i])
-	{
-		j = 0;
-		if (av[i][j] == '\0')
-			return (0);
-		if (is_valid_string(av[i]))
-			return (1);
-		if ((av[i][0] == '+' || av[i][0] == '-') && av[i][1] != '\0')
-			j++;
-		while (av[i][j])
-		{
-			if ('0' > av[i][j] || av[i][j] > '9')
-				return (0);
-			j++;
-		}
-		i++;
-	}
-	return (1);
 }
 
 // static void    decision(t_list **a, t_list **b, int c)
 // {
 //     if (c == 10)
 //         simple_algo(a, b); //* lowe disorder
-//     if (c == 20) 
+//     if (c == 20)
 //         md(a, b); //* medium disorder
 //     if (c == 30)
 //         hd(a, b); //* hard disorder
@@ -74,27 +45,23 @@ static int	check_valid_str(char **av)
 
 int	main(int ac, char **av)
 {
-	int		c;
-	t_list	*a;
-	t_list	*b;
-
-	if (ac == 1)
+	t_list *a = NULL;
+	t_list *b = NULL;
+	int c = which_flags(av);
+	if (ac < 2)
 		return (0);
-	a = NULL;
-	b = NULL;
-	c = flags(av);
-	if (!check_valid_str(av))
+	if (!check_valid_arg(ac, av))
 	{
 		write(2, "Error\n", 6);
 		return (1);
 	}
-	if (!linker(ac, av, &a, 1) || !ft_check_duplicate(a))
-	{
-		ft_lstclear(&a);
-		write(2, "Error\n", 6);
-		return (1);
-	}
+	// if(!linker(ac, av, &a, &b) || !check_duplicate(a, b)) //todo: function still not created
+	// {
+	// 	write(2, "Error\n", 6);
+	// 	ft_lstclear(&a);
+	// 	return (1);
+	// }
 	// decision(&a, &b, c);
-	ft_lstclear(&a);
+	// ft_lstclear(&a);
 	return (0);
 }

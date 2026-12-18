@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 11:49:57 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/17 17:03:19 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/18 16:47:15 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,3 +32,6 @@ void	push(t_list **a, t_list **b, char opr)
 	else if (opr == 'b' && op_push(&a, &b))
 		write(1, "pb\n", 3);
 }
+
+
+//todo: there is a major issue on this file
