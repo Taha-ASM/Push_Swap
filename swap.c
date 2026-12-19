@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 11:54:09 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/17 16:21:20 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/19 10:01:08 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,20 +29,11 @@ static int	op_swap(t_list **stack)
 
 void	swap(t_list **a, t_list **b, char opr)
 {
-	if (opr == 'a')
-	{
-		op_swap(a);
-		write(1, "sa\n", 3);
-	}
-	else if (opr == 'b')
-	{
-		op_swap(b);
-		write(1, "sb\n", 3);
-	}
+	if (opr == 'a' && op_swap(a))
+		ft_printf("sa\n");
+	else if (opr == 'b' && op_swap(b))
+		ft_printf("sa\n");
 	else if (opr == 's')
-	{
-		op_swap(a);
-		op_swap(b);
-		write(1, "ss\n", 3);
-	}
+		if (op_swap(a) | op_swap(b))
+			ft_printf("ss\n");
 }
