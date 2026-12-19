@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/19 09:17:47 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/19 10:53:50 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,7 +36,7 @@
 //     if (c == 10)
 //         simple_algo(a, b); //* lowe disorder
 //     if (c == 20)
-//         md(a, b); //* medium disorder
+//         medium_algo(a, b); //* medium disorder
 //     if (c == 30)
 //         hd(a, b); //* hard disorder
 //     if (c == 0 || c == 40)
@@ -67,3 +67,7 @@ int	main(int ac, char **av)
 }
 
 //todo: disorder function
+//todo: flag bench
+
+
+//todo: last task bonus

@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:30 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/19 09:18:22 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/19 10:30:02 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,5 +43,6 @@ int					check_duplicate(t_list *a);
 ssize_t				ft_size_atoi(char *str);
 //* operations functions
 void				swap(t_list **a, t_list **b, char opr);
+void				push(t_list **a, t_list **b, char opr);
 
 #endif
