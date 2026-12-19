@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:30 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/18 16:48:26 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/19 09:18:22 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,6 +38,9 @@ int					ft_putstr(char *s);
 int					ft_putchar(char c);
 int					check_valid_arg(int ac, char **av);
 int					ft_strcmp(char *str1, char *str2);
+int					linker(int ac, char **av, t_list **a, int i);
+int					check_duplicate(t_list *a);
+ssize_t				ft_size_atoi(char *str);
 //* operations functions
 void				swap(t_list **a, t_list **b, char opr);
 

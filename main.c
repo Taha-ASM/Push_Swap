@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/18 16:54:09 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/19 09:17:47 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -55,12 +55,12 @@ int	main(int ac, char **av)
 		write(2, "Error\n", 6);
 		return (1);
 	}
-	// if(!linker(ac, av, &a, &b) || !check_duplicate(a, b)) //todo: function still not created
-	// {
-	// 	write(2, "Error\n", 6);
-	// 	ft_lstclear(&a);
-	// 	return (1);
-	// }
+	if(!linker(ac, av, &a, 1) || !check_duplicate(a))
+	{
+		write(2, "Error\n", 6);
+		ft_lstclear(&a);
+		return (1);
+	}
 	// decision(&a, &b, c);
 	// ft_lstclear(&a);
 	return (0);
