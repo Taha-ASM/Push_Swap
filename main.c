@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/19 10:53:50 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/19 11:55:48 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -45,8 +45,11 @@
 
 int	main(int ac, char **av)
 {
-	t_list *a = NULL;
-	t_list *b = NULL;
+	t_list	*a;
+	t_list	*b;
+
+	a = NULL;
+	b = NULL;
 	// int c = which_flags(av); //todo: coming soon...
 	if (ac < 2)
 		return (0);
@@ -55,19 +58,17 @@ int	main(int ac, char **av)
 		write(2, "Error\n", 6);
 		return (1);
 	}
-	if(!linker(ac, av, &a, 1) || !check_duplicate(a))
+	if (!linker(ac, av, &a, 1) || !check_duplicate(a))
 	{
 		write(2, "Error\n", 6);
 		ft_lstclear(&a);
 		return (1);
 	}
 	// decision(&a, &b, c);
-	// ft_lstclear(&a);
+	ft_lstclear(&a);
 	return (0);
 }
 
-//todo: disorder function
-//todo: flag bench
-
-
-//todo: last task bonus
+// todo: disorder function
+// todo: flag bench
+// todo: last task bonus

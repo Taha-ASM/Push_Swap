@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:36:50 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/18 16:48:20 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/19 11:56:12 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -63,7 +63,7 @@ int	check_valid_arg(int ac, char **av)
 	while (i < ac)
 	{
 		if (!(is_flag(av[1]) || check_str(av[i])))
-			return 0;
+			return (0);
 		i++;
 	}
 	return (1);
