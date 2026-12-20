@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:36:50 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/19 11:56:12 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/20 13:59:14 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,6 +35,8 @@ static int	is_flag(char *str)
 	else if (ft_strcmp(str, "--complex"))
 		return (1);
 	else if (ft_strcmp(str, "--adaptive"))
+		return (1);
+	else if (ft_strcmp(str, "--bench"))
 		return (1);
 	return (0);
 }
