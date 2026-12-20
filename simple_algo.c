@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 11:30:34 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/19 11:56:50 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/20 15:32:49 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,6 @@
 
 // todo: selection sorts
 
-t_list	*simple_algo(t_list **a, t_list **b)
-{
-}
+// t_list	*simple_algo(t_list **a, t_list **b)
+// {
+// }

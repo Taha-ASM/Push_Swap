@@ -6,32 +6,32 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/20 15:23:41 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/20 15:52:08 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static int	which_flags(char **av)
-{
-	int	c;
+// static int	which_flags(char **av)
+// {
+// 	int	c;
 
-	c = 0;
-	if (av[1][0] == '-' && av[1][1] == '-' && av[1][2] != '\0')
-	{
-		if (ft_strcmp(av[1] + 2, "simple"))
-			c = 10;
-		else if (ft_strcmp(av[1] + 2, "medium"))
-			c = 20;
-		else if (ft_strcmp(av[1] + 2, "complex"))
-			c = 30;
-		else if (ft_strcmp(av[1] + 2, "adaptive"))
-			c = 40;
-		else if (ft_strcmp(av[1] + 2, "bench"))
-			c = 50;
-	}
-	return (c);
-}
+// 	c = 0;
+// 	if (av[1][0] == '-' && av[1][1] == '-' && av[1][2] != '\0')
+// 	{
+// 		if (ft_strcmp(av[1] + 2, "simple"))
+// 			c = 10;
+// 		else if (ft_strcmp(av[1] + 2, "medium"))
+// 			c = 20;
+// 		else if (ft_strcmp(av[1] + 2, "complex"))
+// 			c = 30;
+// 		else if (ft_strcmp(av[1] + 2, "adaptive"))
+// 			c = 40;
+// 		else if (ft_strcmp(av[1] + 2, "bench"))
+// 			c = 50;
+// 	}
+// 	return (c);
+// }
 
 // static void    decision(t_list **a, t_list **b, int c)
 // {
@@ -70,5 +70,3 @@ int	main(int ac, char **av)
 	ft_lstclear(&a);
 	return (0);
 }
-
-// todo: last task bonus
