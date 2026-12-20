@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/19 08:59:24 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/19 09:18:16 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/20 15:10:38 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,8 +30,7 @@ int	linker(int ac, char **av, t_list **a, int i)
 		{
 			if (new)
 				free(new);
-			free(j);
-			return (0);
+			return (free(j), 0);
 		}
 		ft_lstadd_back(a, new);
 		i++;
