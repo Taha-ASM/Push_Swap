@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/20 14:21:25 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/20 14:33:42 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,29 +21,29 @@ static int	which_flags(char **av)
 	{
 		if (ft_strcmp(av[1] + 2, "simple"))
 			c = 10;
-		if (ft_strcmp(av[1] + 2, "medium"))
+		else if (ft_strcmp(av[1] + 2, "medium"))
 			c = 20;
-		if (ft_strcmp(av[1] + 2, "complex"))
+		else if (ft_strcmp(av[1] + 2, "complex"))
 			c = 30;
-		if (ft_strcmp(av[1] + 2, "adaptive"))
+		else if (ft_strcmp(av[1] + 2, "adaptive"))
 			c = 40;
-		if (ft_strcmp(av[1] + 2, "bench"))
+		else if (ft_strcmp(av[1] + 2, "bench"))
 			c = 50;
 	}
 	return (c);
 }
 
-// static void    decision(t_list **a, t_list **b, int c)
-// {
-//     if (c == 10)
-//         simple_algo(a, b); //* lowe disorder
-//     if (c == 20)
-//         medium_algo(a, b); //* medium disorder
-//     if (c == 30)
-//         hd(a, b); //* hard disorder
-//     if (c == 0 || c == 40)
-//         adp(a, b);  //* adaptive disorder
-// }
+static void    decision(t_list **a, t_list **b, int c)
+{
+    if (c == 10)
+        simple_algo(a, b);
+    // else if (c == 20)
+    //     medium_algo(a, b);
+    // else if (c == 30)
+    //     complex_algo(a, b);
+    // else if (c == 0 || c == 40)
+    //     disorder(a);
+}
 
 int	main(int ac, char **av)
 {
