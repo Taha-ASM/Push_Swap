@@ -6,13 +6,13 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/19 10:29:19 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/19 11:56:21 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/21 10:49:08 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static int	op_rotate(t_list **stack)
+int	rotate(t_list **stack, char *opr)
 {
 	t_list	*tmp;
 
@@ -22,16 +22,6 @@ static int	op_rotate(t_list **stack)
 	*stack = (*stack)->next;
 	tmp->next = NULL;
 	ft_lstadd_back(stack, tmp);
+	ft_printf("%s\n", opr);
 	return (1);
-}
-
-void	rotate(t_list **a, t_list **b, char opr)
-{
-	if (opr == 'a' && op_rotate(a))
-		ft_printf("ra\n");
-	else if (opr == 'b' && op_rotate(b))
-		ft_printf("rb\n");
-	else if (opr == 'r')
-		if (op_rotate(a) | op_rotate(b))
-			ft_printf("rr\n");
 }

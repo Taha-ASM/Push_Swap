@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:30 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/20 15:52:57 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/21 10:52:55 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,9 +44,9 @@ ssize_t				ft_size_atoi(char *str);
 void				ft_lstadd_front(t_list **head, t_list *new);
 t_list				*ft_lstlast(t_list **head);
 //* operations functions
-void				swap(t_list **a, t_list **b, char opr);
-void				push(t_list **a, t_list **b, char opr);
-void				rotate(t_list **a, t_list **b, char opr);
-void				rev_rotate(t_list **a, t_list **b, char opr);
+int					swap(t_list **stack, char *opr);
+int					push(t_list **a, t_list **b, char *opr);
+int					rotate(t_list **stack, char *opr);
+int					rev_rotate(t_list **stack, char *opr);
 
 #endif
