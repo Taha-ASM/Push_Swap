@@ -34,5 +34,7 @@ double	disorder(t_list *a)
 		}
 		curr = curr->next;
 	}
+	if(pair == 0)
+		return 0;
 	return ((double)mistake / (double)pair);
 }

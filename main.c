@@ -12,26 +12,24 @@
 
 #include "push_swap.h"
 
-// static int	which_flags(char **av)
-// {
-// 	int	c;
+static int	which_flags(char **av)
+{
+	int	c;
 
-// 	c = 0;
-// 	if (av[1][0] == '-' && av[1][1] == '-' && av[1][2] != '\0')
-// 	{
-// 		if (ft_strcmp(av[1] + 2, "simple"))
-// 			c = 10;
-// 		else if (ft_strcmp(av[1] + 2, "medium"))
-// 			c = 20;
-// 		else if (ft_strcmp(av[1] + 2, "complex"))
-// 			c = 30;
-// 		else if (ft_strcmp(av[1] + 2, "adaptive"))
-// 			c = 40;
-// 		else if (ft_strcmp(av[1] + 2, "bench"))
-// 			c = 50;
-// 	}
-// 	return (c);
-// }
+	c = 0;
+	if (av[1][0] == '-' && av[1][1] == '-' && av[1][2] != '\0')
+	{
+		if (ft_strcmp(av[1] + 2, "simple"))
+			c = 10;
+		else if (ft_strcmp(av[1] + 2, "medium"))
+			c = 20;
+		else if (ft_strcmp(av[1] + 2, "complex"))
+			c = 30;
+		else if (ft_strcmp(av[1] + 2, "adaptive"))
+			c = 40;
+	}
+	return (c);
+}
 
 // static void    decision(t_list **a, t_list **b, int c)
 // {
@@ -52,7 +50,7 @@ int	main(int ac, char **av)
 
 	a = NULL;
 	b = NULL;
-	// int c = which_flags(av);
+	int c = which_flags(av);
 	if (ac < 2)
 		return (0);
 	if (!check_valid_arg(ac, av))

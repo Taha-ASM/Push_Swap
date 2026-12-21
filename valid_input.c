@@ -22,8 +22,6 @@ static int	is_flag(char *str)
 		return (1);
 	else if (ft_strcmp(str, "--adaptive"))
 		return (1);
-	else if (ft_strcmp(str, "--bench"))
-		return (1);
 	return (0);
 }
 
@@ -32,7 +30,7 @@ static int	check_str(char *av)
 	int	j;
 
 	j = 0;
-	if ((av[j] == '-' || av[j] == '+') && av[j + 1])
+	if ((av[j] == '-' || av[j] == '+') && av[j + 1] != '\0')
 		j++;
 	while (av[j])
 	{
@@ -78,7 +76,7 @@ int	check_valid_arg(int ac, char **av)
 	i = 1;
 	while (i < ac)
 	{
-		if (ft_strcmp(av[1], av[2]))
+		if (ac > 2 && ft_strcmp(av[1], av[2]))
 			return (0);
 		if (is_algo_flag(av[i]))
 			count_algo++;
