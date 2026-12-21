@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 11:49:57 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/21 10:57:34 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/21 11:56:01 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,6 @@ int	push(t_list **src, t_list **dest, char *opr)
 	*src = (*src)->next;
 	tmp->next = *dest;
 	*dest = tmp;
-	ft_printf("%s", opr);
+	ft_printf("%s\n", opr);
 	return (1);
 }

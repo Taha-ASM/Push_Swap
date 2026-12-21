@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/21 11:05:39 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/21 12:02:57 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,26 +31,27 @@ static int	which_flags(char **av)
 	return (c);
 }
 
-// static void    decision(t_list **a, t_list **b, int c)
-// {
-//     if (c == 10)
-//         simple_algo(a, b);
-//     // else if (c == 20)
-//     //     medium_algo(a, b);
-//     // else if (c == 30)
-//     //     complex_algo(a, b);
-//     // else if (c == 0 || c == 40)
-//     //     disorder(a);
-// }
+static void	decision(t_list **a, t_list **b, int c)
+{
+	if (c == 10 || ft_lstsize(*a) <= 5)
+		simple(a, b);
+	// else if (c == 20)
+	//     medium_algo(a, b);
+	// else if (c == 30)
+	//     complex_algo(a, b);
+	// else if (c == 0 || c == 40)
+	//     disorder(a);
+}
 
 int	main(int ac, char **av)
 {
 	t_list	*a;
 	t_list	*b;
+	int		c;
 
 	a = NULL;
 	b = NULL;
-	int c = which_flags(av);
+	c = which_flags(av);
 	if (ac < 2)
 		return (0);
 	if (!check_valid_arg(ac, av))
@@ -64,7 +65,8 @@ int	main(int ac, char **av)
 		ft_lstclear(&a);
 		return (1);
 	}
-	// decision(&a, &b, c);
+	decision(&a, &b, c);
 	ft_lstclear(&a);
 	return (0);
 }
+// todo: apply the res of disorder to which algo is going to use

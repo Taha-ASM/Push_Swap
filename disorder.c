@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 14:02:39 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/20 14:17:16 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/21 12:02:18 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,7 +34,7 @@ double	disorder(t_list *a)
 		}
 		curr = curr->next;
 	}
-	if(pair == 0)
-		return 0;
+	if (pair == 0)
+		return (0);
 	return ((double)mistake / (double)pair);
 }

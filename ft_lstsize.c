@@ -1,19 +1,26 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   simple_algo.c                                      :+:      :+:    :+:   */
+/*   ft_lstsize.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/17 11:30:34 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/20 15:32:49 by tait-si          ###   ########.fr       */
+/*   Created: 2026/12/21 11:49:50 by tait-si           #+#    #+#             */
+/*   Updated: 2026/12/21 12:02:30 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-// todo: selection sorts
+unsigned int	ft_lstsize(t_list *head)
+{
+	int	i;
 
-// t_list	*simple_algo(t_list **a, t_list **b)
-// {
-// }
+	i = 0;
+	while (head)
+	{
+		i++;
+		head = head->next;
+	}
+	return (i);
+}

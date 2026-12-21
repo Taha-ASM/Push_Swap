@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:36:50 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/20 15:51:36 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/21 12:02:44 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -57,12 +57,12 @@ static int	adap_flag(char **av, int i)
 	if (ft_strcmp(av[i], "--adaptive"))
 	{
 		i++;
-		if(ft_strcmp(av[i], "--simple"))
-			return 0;
-		if(ft_strcmp(av[i], "--complex"))
-			return 0;
-		if(ft_strcmp(av[i], "--medium"))
-			return 0;
+		if (ft_strcmp(av[i], "--simple"))
+			return (0);
+		if (ft_strcmp(av[i], "--complex"))
+			return (0);
+		if (ft_strcmp(av[i], "--medium"))
+			return (0);
 	}
 	return (1);
 }
@@ -81,7 +81,7 @@ int	check_valid_arg(int ac, char **av)
 		if (is_algo_flag(av[i]))
 			count_algo++;
 		if (!adap_flag(av, i))
-			return 0;
+			return (0);
 		if (!(is_flag(av[i]) || check_str(av[i])))
 			return (0);
 		i++;
