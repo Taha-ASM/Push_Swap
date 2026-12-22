@@ -6,13 +6,13 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/20 14:02:39 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/21 12:02:18 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/22 10:05:48 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-double	disorder(t_list *a)
+double	disorder(t_list **a)
 {
 	size_t	pair;
 	size_t	mistake;
@@ -21,7 +21,7 @@ double	disorder(t_list *a)
 
 	pair = 0;
 	mistake = 0;
-	curr = a;
+	curr = *a;
 	while (curr)
 	{
 		next = curr->next;
@@ -37,4 +37,14 @@ double	disorder(t_list *a)
 	if (pair == 0)
 		return (0);
 	return ((double)mistake / (double)pair);
+}
+
+void adaptive_decesion(double res, t_list **a, t_list **b)
+{
+	if(res < 0.2)
+		simple(a, b);
+	// else if(0.2 <= res && res < 0.5)
+	// 	medium(a, b);
+	// else if(res >= 0.5)
+	// 	hard(a, b);
 }

@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:30 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/21 12:01:47 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/22 10:05:57 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,6 +44,8 @@ ssize_t				ft_size_atoi(char *str);
 void				ft_lstadd_front(t_list **head, t_list *new);
 t_list				*ft_lstlast(t_list **head);
 unsigned int		ft_lstsize(t_list *head);
+double				disorder(t_list **a);
+void				adaptive_decesion(double res, t_list **a, t_list **b);
 //* operations functions
 int					swap(t_list **stack, char *opr);
 int					push(t_list **a, t_list **b, char *opr);

@@ -1,60 +1,61 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   SIMPLE.c                                           :+:      :+:    :+:   */
+/*   simple.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 11:30:34 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/21 12:01:30 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/22 10:10:30 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+#include <stdio.h>
 
-static unsigned int	compare(t_list *a)
+static int	search(t_list *a)
 {
-	int				cmp;
-	unsigned int	count;
-	t_list			*temp;
+	int				small;
+	unsigned int	index;
+	t_list			*tmp;
 
-	cmp = *(int *)a->value;
-	temp = a;
-	while (temp)
+	small = *(int *)a->value;
+	tmp = a;
+	while (tmp)
 	{
-		if (cmp > *(int *)temp->value)
-			cmp = *(int *)temp->value;
-		temp = temp->next;
+		if (small > *(int *)tmp->value)
+			small = *(int *)tmp->value;
+		tmp = tmp->next;
 	}
-	temp = a;
-	count = 0;
-	while (temp)
+	tmp = a;
+	index = 0;
+	while (tmp)
 	{
-		if (cmp == *(int *)temp->value)
-			return (count);
-		temp = temp->next;
-		count++;
+		if (small == *(int *)tmp->value)
+			return (index);
+		index++;
+		tmp = tmp->next;
 	}
 	return (0);
 }
 
-static void	swap_it(t_list **a, t_list **b, unsigned int count)
+static void	swap_it(t_list **a, t_list **b, unsigned int index)
 {
 	unsigned int	total_size;
-	int				count2;
+	unsigned int	count2;
 
 	total_size = ft_lstsize(*a);
-	if (count <= total_size / 2)
+	if (index <= total_size / 2)
 	{
-		while (count > 0)
+		while (index > 0)
 		{
 			rotate(a, "ra");
-			count--;
+			index--;
 		}
 	}
 	else
 	{
-		count2 = total_size - count;
+		count2 = total_size - index;
 		while (count2 > 0)
 		{
 			rev_rotate(a, "rra");
@@ -66,14 +67,14 @@ static void	swap_it(t_list **a, t_list **b, unsigned int count)
 
 int	simple(t_list **a, t_list **b)
 {
-	unsigned int	count;
+	unsigned int	index;
 
 	if (!a || !*a)
 		return (0);
 	while (ft_lstsize(*a) > 2)
 	{
-		count = compare(*a);
-		swap_it(a, b, count);
+		index = search(*a);
+		swap_it(a, b, index);
 	}
 	if (*(int *)(*a)->value > *(int *)(*a)->next->value)
 		swap(a, "sa");
