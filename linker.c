@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/19 08:59:24 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/21 10:27:53 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/23 11:21:41 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 int	linker(int ac, char **av, t_list **a, int i)
 {
-	ssize_t	*j;
+	ssize_t	j;
 	t_list	*new;
 
 	if (ac > 1 && av[1] && av[1][0] == '-' && av[1][1] == '-'
@@ -22,17 +22,12 @@ int	linker(int ac, char **av, t_list **a, int i)
 		i = 2;
 	while (i < ac)
 	{
-		j = malloc(sizeof(ssize_t));
-		if (!j)
+		j = ft_size_atoi(av[i]);
+		if ((j > INT_MAX || j < INT_MIN) || !new)
 			return (0);
-		*j = ft_size_atoi(av[i]);
 		new = new_node(j);
-		if ((*j > INT_MAX || *j < INT_MIN) || !new)
-		{
-			if (new)
-				free(new);
-			return (free(j), 0);
-		}
+		if (!new)
+			return (ft_lstclear(a), 0);
 		ft_lstadd_back(a, new);
 		i++;
 	}
@@ -50,7 +45,7 @@ int	check_duplicate(t_list *a)
 		next = curr->next;
 		while (next)
 		{
-			if (*(int *)curr->value == *(int *)next->value)
+			if (curr->value == next->value)
 				return (0);
 			next = next->next;
 		}
