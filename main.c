@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/23 13:00:06 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/23 13:02:07 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -71,7 +71,7 @@ int	main(int ac, char **av)
 		ft_lstclear(&a);
 		return (1);
 	}
-	if(is_sorted(a))
+	if (is_sorted(a))
 		decision(&a, &b, c);
 	ft_lstclear(&a);
 	return (0);
