@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:30 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/23 10:56:20 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/23 13:00:29 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,6 +48,7 @@ int					check_duplicate(t_list *a);
 ssize_t				ft_size_atoi(char *str);
 double				disorder(t_list *a);
 void				adaptive_decesion(double res, t_list **a, t_list **b);
+int					is_sorted(t_list *a);
 //* operations functions
 int					swap(t_list **stack, char *opr);
 int					push(t_list **a, t_list **b, char *opr);

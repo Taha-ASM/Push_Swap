@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/23 11:21:06 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/23 13:00:06 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,7 +58,7 @@ int	main(int ac, char **av)
 	a = NULL;
 	b = NULL;
 	c = which_flags(av);
-	if (ac < 2)
+	if (ac <= 2)
 		return (0);
 	if (!check_valid_arg(ac, av))
 	{
@@ -71,7 +71,8 @@ int	main(int ac, char **av)
 		ft_lstclear(&a);
 		return (1);
 	}
-	decision(&a, &b, c);
+	if(is_sorted(a))
+		decision(&a, &b, c);
 	ft_lstclear(&a);
 	return (0);
 }
