@@ -6,18 +6,20 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:23 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/23 13:02:07 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/24 14:42:18 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 #include "stdio.h"
 
-static int	which_flags(char **av)
+static int	which_flags(int ac, char **av)
 {
 	int	c;
 
 	c = 0;
+	if(ac == 1)
+		return -1;
 	if (av[1][0] == '-' && av[1][1] == '-' && av[1][2] != '\0')
 	{
 		if (ft_strcmp(av[1] + 2, "simple"))
@@ -57,8 +59,8 @@ int	main(int ac, char **av)
 
 	a = NULL;
 	b = NULL;
-	c = which_flags(av);
-	if (ac <= 2)
+	c = which_flags(ac, av);
+	if (ac <= 2 || ac == 1)
 		return (0);
 	if (!check_valid_arg(ac, av))
 	{
