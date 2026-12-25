@@ -6,12 +6,12 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/19 08:59:24 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/23 11:21:41 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/25 13:11:40 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
-
+#include <stdio.h>
 int	linker(int ac, char **av, t_list **a, int i)
 {
 	ssize_t	j;
@@ -19,11 +19,11 @@ int	linker(int ac, char **av, t_list **a, int i)
 
 	if (ac > 1 && av[1] && av[1][0] == '-' && av[1][1] == '-'
 		&& av[1][2] != '\0')
-		i = 2;
+		i = 2;	
 	while (i < ac)
 	{
 		j = ft_size_atoi(av[i]);
-		if ((j > INT_MAX || j < INT_MIN) || !new)
+		if (j > 2147483647 || j < -2147483648)
 			return (0);
 		new = new_node(j);
 		if (!new)
