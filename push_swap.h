@@ -6,7 +6,7 @@
 /*   By: tait-si <tait-si@student.1337.ma>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 08:58:30 by tait-si           #+#    #+#             */
-/*   Updated: 2026/12/23 13:00:29 by tait-si          ###   ########.fr       */
+/*   Updated: 2026/12/25 13:26:08 by tait-si          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -49,6 +49,7 @@ ssize_t				ft_size_atoi(char *str);
 double				disorder(t_list *a);
 void				adaptive_decesion(double res, t_list **a, t_list **b);
 int					is_sorted(t_list *a);
+void				assign_index(t_list *stack);
 //* operations functions
 int					swap(t_list **stack, char *opr);
 int					push(t_list **a, t_list **b, char *opr);
@@ -56,5 +57,7 @@ int					rotate(t_list **stack, char *opr);
 int					rev_rotate(t_list **stack, char *opr);
 //* algorithm algo
 int					simple(t_list **a, t_list **b);
+void				medium(t_list **a, t_list **b);
+void				complex(t_list **a, t_list **b, unsigned int size);
 
 #endif
